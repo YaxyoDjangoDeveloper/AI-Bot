@@ -23,7 +23,7 @@ async def btn_ai_chat(message: Message, state: FSMContext) -> None:
     await state.set_state(AiChatStates.chatting)
     await state.update_data(history=[])
     await message.answer(
-        "🤖 <b>AI suhbat</b> boshlandi!\n"
+        "🤖 <b>AI chat</b> boshlandi!\n"
         "Istalgan savolingizni yozing. Chiqish uchun <b>🔙 Chiqish</b> tugmasini bosing.",
         reply_markup=exit_chat_kb(),
         parse_mode="HTML",

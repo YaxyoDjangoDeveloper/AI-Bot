@@ -18,7 +18,7 @@ class Settings(BaseSettings):
     PAYMENT_GROUP_ID: int = 0
     GEMINI_API_KEY: str = ""
     GEMINI_MODEL: str = "gemini-3.8-flash"
-    DATABASE_URL: str = "sqlite+aiosqlite:///./superbot.db"
+    DATABASE_URL: str = f"sqlite+aiosqlite:///data/superbot.db"
     CARD_NUMBER: str = "8600 0000 0000 0000"
     CARD_OWNER: str = "Ism Familiya"
     DOWNLOAD_DIR: Path = Path("./downloads")

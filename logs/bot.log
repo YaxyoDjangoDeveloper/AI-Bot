@@ -1,0 +1,75 @@
+2026-12-09 17:18:51 | INFO     | __main__ | Bot ishga tushmoqda...
+2026-12-09 17:18:55 | INFO     | aiogram.dispatcher | Start polling
+2026-12-09 17:18:56 | INFO     | aiogram.dispatcher | Run polling for bot @langchain_AI_bot id=8825679376 - 'AI-Bot'
+2026-12-09 17:19:00 | INFO     | aiogram.event | Update id=468131321 is handled. Duration 1223 ms by bot id=8825679376
+2026-12-09 17:19:05 | INFO     | aiogram.event | Update id=468131322 is handled. Duration 262 ms by bot id=8825679376
+2026-12-09 17:21:12 | INFO     | aiogram.event | Update id=468131323 is handled. Duration 75826 ms by bot id=8825679376
+2026-12-09 17:21:19 | INFO     | aiogram.event | Update id=468131324 is handled. Duration 140 ms by bot id=8825679376
+2026-12-09 17:21:23 | INFO     | google_genai.models | AFC is enabled with max remote calls: 10.
+2026-12-09 17:21:26 | INFO     | httpx2 | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.8-flash:generateContent "HTTP/1.1 200 OK"
+2026-12-09 17:21:26 | INFO     | aiogram.event | Update id=468131325 is handled. Duration 4162 ms by bot id=8825679376
+2026-12-09 17:21:34 | INFO     | google_genai.models | AFC is enabled with max remote calls: 10.
+2026-12-09 17:21:43 | INFO     | httpx2 | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.8-flash:generateContent "HTTP/1.1 200 OK"
+2026-12-09 17:21:43 | INFO     | aiogram.event | Update id=468131326 is handled. Duration 9278 ms by bot id=8825679376
+2026-12-09 17:21:47 | INFO     | aiogram.event | Update id=468131327 is handled. Duration 140 ms by bot id=8825679376
+2026-12-09 17:21:49 | INFO     | aiogram.event | Update id=468131328 is handled. Duration 192 ms by bot id=8825679376
+2026-12-09 17:21:56 | INFO     | aiogram.event | Update id=468131329 is handled. Duration 1151 ms by bot id=8825679376
+2026-12-09 17:22:02 | INFO     | aiogram.event | Update id=468131330 is handled. Duration 178 ms by bot id=8825679376
+2026-12-09 17:22:13 | INFO     | aiogram.event | Update id=468131331 is handled. Duration 1869 ms by bot id=8825679376
+2026-12-09 17:22:21 | INFO     | aiogram.event | Update id=468131332 is handled. Duration 415 ms by bot id=8825679376
+2026-12-09 17:22:26 | INFO     | aiogram.event | Update id=468131333 is handled. Duration 151 ms by bot id=8825679376
+2026-12-09 17:22:36 | INFO     | aiogram.event | Update id=468131334 is handled. Duration 135 ms by bot id=8825679376
+2026-12-09 17:22:43 | INFO     | google_genai.models | AFC is enabled with max remote calls: 10.
+2026-12-09 17:23:01 | INFO     | httpx2 | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.8-flash:generateContent "HTTP/1.1 200 OK"
+2026-12-09 17:23:02 | INFO     | aiogram.event | Update id=468131335 is handled. Duration 20076 ms by bot id=8825679376
+2026-12-09 17:24:23 | INFO     | aiogram.dispatcher | Polling stopped
+2026-12-09 17:24:23 | ERROR    | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-09 17:24:23 | WARNING  | aiogram.dispatcher | Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8825679376)
+2026-12-09 17:24:23 | INFO     | aiogram.dispatcher | Polling stopped for bot @langchain_AI_bot id=8825679376 - 'AI-Bot'
+2026-12-09 17:30:48 | INFO     | __main__ | Bot ishga tushmoqda...
+2026-12-09 17:31:01 | INFO     | aiogram.dispatcher | Start polling
+2026-12-09 17:31:01 | INFO     | aiogram.dispatcher | Run polling for bot @langchain_AI_bot id=8825679376 - 'AI-Bot'
+2026-12-09 17:31:18 | INFO     | aiogram.event | Update id=468131337 is handled. Duration 1096 ms by bot id=8825679376
+2026-12-09 17:31:22 | INFO     | google_genai.models | AFC is enabled with max remote calls: 10.
+2026-12-09 17:31:25 | INFO     | httpx2 | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.8-flash:generateContent "HTTP/1.1 200 OK"
+2026-12-09 17:31:30 | INFO     | aiogram.event | Update id=468131338 is handled. Duration 9023 ms by bot id=8825679376
+2026-12-09 17:31:40 | INFO     | google_genai.models | AFC is enabled with max remote calls: 10.
+2026-12-09 17:31:56 | INFO     | httpx2 | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.8-flash:generateContent "HTTP/1.1 200 OK"
+2026-12-09 17:31:56 | INFO     | aiogram.event | Update id=468131339 is handled. Duration 16672 ms by bot id=8825679376
+2026-12-09 17:32:25 | INFO     | aiogram.event | Update id=468131340 is handled. Duration 172 ms by bot id=8825679376
+2026-12-09 17:32:26 | INFO     | aiogram.event | Update id=468131341 is handled. Duration 184 ms by bot id=8825679376
+2026-12-09 17:33:03 | INFO     | aiogram.event | Update id=468131342 is handled. Duration 33120 ms by bot id=8825679376
+2026-12-09 17:33:18 | INFO     | aiogram.event | Update id=468131343 is handled. Duration 12939 ms by bot id=8825679376
+2026-12-09 17:37:58 | INFO     | aiogram.dispatcher | Polling stopped
+2026-12-09 17:37:58 | ERROR    | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-09 17:37:58 | WARNING  | aiogram.dispatcher | Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8825679376)
+2026-12-09 17:37:58 | INFO     | aiogram.dispatcher | Polling stopped for bot @langchain_AI_bot id=8825679376 - 'AI-Bot'
+2026-12-20 19:02:12 | INFO     | __main__ | Bot ishga tushmoqda...
+2026-12-20 19:02:12 | INFO     | aiogram.dispatcher | Start polling
+2026-12-20 19:02:12 | INFO     | aiogram.dispatcher | Run polling for bot @langchain_AI_bot id=8825679376 - 'AI-Bot'
+2026-12-20 19:02:31 | INFO     | aiogram.event | Update id=468131344 is handled. Duration 775 ms by bot id=8825679376
+2026-12-20 19:02:35 | INFO     | aiogram.event | Update id=468131345 is handled. Duration 210 ms by bot id=8825679376
+2026-12-20 19:04:12 | INFO     | aiogram.event | Update id=468131347 is handled. Duration 678 ms by bot id=8825679376
+2026-12-20 19:04:23 | INFO     | aiogram.event | Update id=468131346 is handled. Duration 91826 ms by bot id=8825679376
+2026-12-20 19:04:29 | INFO     | aiogram.event | Update id=468131348 is handled. Duration 271 ms by bot id=8825679376
+2026-12-20 19:04:32 | INFO     | aiogram.event | Update id=468131349 is handled. Duration 584 ms by bot id=8825679376
+2026-12-20 19:04:40 | INFO     | google_genai.models | AFC is enabled with max remote calls: 10.
+2026-12-20 19:04:58 | INFO     | httpx2 | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.8-flash:generateContent "HTTP/1.1 200 OK"
+2026-12-20 19:04:59 | INFO     | aiogram.event | Update id=468131350 is handled. Duration 19865 ms by bot id=8825679376
+2026-12-20 19:06:37 | INFO     | aiogram.event | Update id=468131351 is handled. Duration 264 ms by bot id=8825679376
+2026-12-20 19:06:40 | INFO     | aiogram.event | Update id=468131352 is handled. Duration 441 ms by bot id=8825679376
+2026-12-20 19:06:44 | INFO     | google_genai.models | AFC is enabled with max remote calls: 10.
+2026-12-20 19:06:47 | INFO     | httpx2 | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.8-flash:streamGenerateContent?alt=sse "HTTP/1.1 200 OK"
+2026-12-20 19:06:50 | INFO     | aiogram.event | Update id=468131353 is handled. Duration 6974 ms by bot id=8825679376
+2026-12-20 19:06:55 | INFO     | aiogram.dispatcher | Polling stopped
+2026-12-20 19:06:55 | ERROR    | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-20 19:06:55 | WARNING  | aiogram.dispatcher | Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8825679376)
+2026-12-20 19:06:55 | INFO     | aiogram.dispatcher | Polling stopped for bot @langchain_AI_bot id=8825679376 - 'AI-Bot'
+2026-12-20 19:22:40 | INFO     | __main__ | Bot ishga tushmoqda...
+2026-12-20 19:22:40 | INFO     | aiogram.dispatcher | Start polling
+2026-12-20 19:22:41 | INFO     | aiogram.dispatcher | Run polling for bot @langchain_AI_bot id=8825679376 - 'AI-Bot'
+2026-12-20 19:23:39 | INFO     | aiogram.event | Update id=468131356 is handled. Duration 624 ms by bot id=8825679376
+2026-12-20 19:23:41 | INFO     | aiogram.event | Update id=468131357 is handled. Duration 291 ms by bot id=8825679376
+2026-12-20 19:23:50 | INFO     | google_genai.models | AFC is enabled with max remote calls: 10.
+2026-12-20 19:23:54 | INFO     | httpx2 | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.8-flash:streamGenerateContent?alt=sse "HTTP/1.1 200 OK"
+2026-12-20 19:24:00 | INFO     | aiogram.event | Update id=468131358 is handled. Duration 10075 ms by bot id=8825679376
